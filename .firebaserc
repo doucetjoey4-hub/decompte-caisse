@@ -1,5 +1,17 @@
 {
   "projects": {
     "default": "decompte-caisse"
+  },
+  "targets": {
+    "decompte-caisse": {
+      "hosting": {
+        "numera": [
+          "numera-decompte"
+        ],
+        "ancien": [
+          "decompte-caisse"
+        ]
+      }
+    }
   }
 }
